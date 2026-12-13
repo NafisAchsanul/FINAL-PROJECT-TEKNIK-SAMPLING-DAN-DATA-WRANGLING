@@ -1,0 +1,18 @@
+issue_id,kategori,variabel,deskripsi,n_terdampak,pct_baris,bukti,sifat,penanganan_diusulkan,keputusan_akhir,status
+Q01,Missing value,"track_name, track_artist, track_album_name",Metadata lagu kosong bersamaan,5,0.015,5 baris; ketiga kolom kosong; popularitas 0,Kesalahan data,Hapus baris,,Terbuka
+Q02,Duplikat persis,semua kolom,Baris identik di semua kolom,0,0.0,duplicated() = 0,Tidak ditemukan,Tidak perlu tindakan,,Terbuka
+Q03,Potential duplicate,track_id,Satu lagu muncul sekali per playlist,4477,13.636,Fitur & popularitas identik; playlist/genre beda,Valid (multi-playlist),Bandingkan keep-first vs agregasi,,Terbuka
+Q04,Potential duplicate,"track_name, track_artist","Nama + artis sama, track_id beda",5129,15.621,Album/tanggal rilis sering berbeda,Ambigu,"Tandai, jangan gabung",,Terbuka
+Q05,Potential duplicate (fuzzy),track_name,"Artis sama, nama mirip (ratio >= 0.9)",125,0.381,Pasangan lagu (bukan baris),Ambigu,Tandai saja,,Terbuka
+Q06,Nilai tidak valid,"tempo, duration_ms, loudness","tempo=0, durasi < 30 dtk, loudness > 0 dB",8,0.024,"Rentang 0-1, key, mode, popularitas lolos","Campuran (1 error, sisanya mungkin valid)",tempo=0 dihapus (baris error); durasi pendek & loudness>0 di-flag,,Terbuka
+Q07,Nilai di luar rentang,"fitur 0-1, key, mode, popularitas",Pelanggaran rentang/domain dasar,0,0.0,0 pelanggaran,Tidak ditemukan,Tidak perlu tindakan,,Terbuka
+Q08,Kategori tidak konsisten,track_artist,Satu artis ditulis dengan huruf berbeda,48,0.146,"7 nama, mis. Cream/CREAM",Kesalahan data,Samakan ke ejaan terbanyak,,Terbuka
+Q09,Kategori tidak konsisten,"playlist_genre, playlist_subgenre",Format dan hubungan subgenre-genre,0,0.0,Semua konsisten,Tidak ditemukan,Tidak perlu tindakan,,Terbuka
+Q10,Tipe data salah,track_album_release_date,Tanggal tersimpan sebagai teks,32833,100.0,dtype object,Kesalahan tipe,Konversi ke datetime,,Terbuka
+Q11,Tipe data salah,"key, mode",Kode kategorikal tersimpan sebagai angka,32833,100.0,int64; dihitung rata-rata menjadi tidak bermakna,Kesalahan tipe,Konversi ke category,,Terbuka
+Q12,Struktural,track_album_release_date,Presisi tanggal campuran (hari/bulan/tahun),1886,5.744,30.947 lengkap; 31 YYYY-MM; 1.855 YYYY,Kesalahan format,Parse + penanda presisi,,Terbuka
+Q13,Struktural,track_album_release_date,Tanggal lengkap berakhir -01-01 (presisi semu),3107,9.463,"Sekitar 10% vs 0,3% yang diharapkan",Ambigu,Pakai release_year; catat keterbatasan,,Terbuka
+Q14,Struktural,playlist_genre,Genre melekat pada playlist; satu lagu bisa multi-genre,1687,5.138,Lagu dengan >1 genre,Valid (desain data),Simpan genres_all + genre utama,,Terbuka
+Q15,Outlier,"speechiness, liveness, loudness, tempo, duration_ms",Outlier IQR; terkonsentrasi pada rap,7139,21.743,Irisan dengan aturan domain sangat kecil,Valid tetapi tidak biasa,Flag; uji sensitivitas hapus vs simpan,,Terbuka
+Q16,Plausibility,track_popularity,Popularitas 0 berpola pada rilisan lama,2703,8.233,"~20% rilisan 2013-14 vs 0,1-0,4% rilisan 2019-20",Valid tetapi tidak biasa,Pertahankan + flag,,Terbuka
+Q17,Struktural,playlist_id -> genre/subgenre,Satu playlist_id tercatat dengan >1 genre/subgenre,1179,3.591,5 playlist >1 genre; 8 playlist >1 subgenre,Ambigu,Simpan genre per keanggotaan di tabel track_playlist,,Terbuka
