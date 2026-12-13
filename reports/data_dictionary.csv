@@ -1,0 +1,24 @@
+variabel,deskripsi,peran_tipe,nilai_diharapkan,dtype,n_unique,%_missing,min,max,mean
+track_id,ID unik lagu Spotify,Identifier,"Satu lagu = satu ID, unik dan tidak missing",object,28356,0.0,,,
+track_name,Judul lagu,Teks,String tidak kosong,object,23449,0.015,,,
+track_artist,Nama artis,Teks / kategorikal nominal,String tidak missing,object,10692,0.015,,,
+track_popularity,Skor popularitas lagu,Numerik diskret,Bilangan bulat 0-100,int64,101,0.0,0.0,100.0,42.477080985593766
+track_album_id,ID album,Identifier,String,object,22545,0.0,,,
+track_album_name,Nama album,Teks,String tidak missing,object,19743,0.015,,,
+track_album_release_date,Tanggal rilis album,Tanggal (tersimpan teks),YYYY-MM-DD (kadang YYYY-MM atau YYYY),object,4530,0.0,,,
+playlist_name,Nama playlist,Teks,String,object,449,0.0,,,
+playlist_id,ID playlist,Identifier,String,object,471,0.0,,,
+playlist_genre,Genre playlist (bukan genre lagu),Kategorikal nominal,"edm, rap, pop, r&b, latin, rock",object,6,0.0,,,
+playlist_subgenre,Subgenre playlist,Kategorikal nominal,"24 nilai, tiap subgenre milik satu genre",object,24,0.0,,,
+danceability,Kecocokan untuk joget,Numerik kontinu,0-1,float64,822,0.0,0.0,0.983,0.6548495202996985
+energy,Intensitas dan aktivitas lagu,Numerik kontinu,0-1,float64,952,0.0,0.000175,1.0,0.6986192707032559
+key,Nada dasar,Kategorikal nominal (kode),Bilangan bulat 0-11,int64,12,0.0,0.0,11.0,5.374470806810222
+loudness,Kekerasan suara rata-rata (dB),Numerik kontinu,Float,float64,10222,0.0,-46.448,1.275,-6.719499131970882
+mode,"Tangga nada, 0 = minor dan 1 = mayor",Biner (kode),0 atau 1,int64,2,0.0,0.0,1.0,0.5657113270185484
+speechiness,"Proporsi unsur ucapan, (tinggi = podcast/rap)",Numerik kontinu,0-1,float64,1270,0.0,0.0,0.918,0.10706806871135748
+acousticness,Keyakinan lagu akustik,Numerik kontinu,0-1,float64,3731,0.0,0.0,0.994,0.17533371507934092
+instrumentalness,Kemungkinan tanpa vokal,Numerik kontinu,0-1,float64,4729,0.0,0.0,0.994,0.08474716133310999
+liveness,Kemungkinan direkam live,Numerik kontinu,0-1,float64,1624,0.0,0.0,0.996,0.19017619529132274
+valence,Kepositifan suasana lagu,Numerik kontinu,0-1,float64,1362,0.0,0.0,0.991,0.5105609737154692
+tempo,Tempo (ketukan per menit),Numerik kontinu,> 0,float64,17684,0.0,0.0,239.44,120.88113154448268
+duration_ms,Durasi lagu (milidetik),Numerik diskret,> 0,int64,19785,0.0,4000.0,517810.0,225799.811622453
