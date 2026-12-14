@@ -32,3 +32,5 @@ Terlihat bukti kuat, fenomena yang terjadi pada industri musik modern, di mana r
 
 3. Bagaimana `energy` berubah menurut dekade rilis pada tiap genre?
 Lagu-lagu yang masuk ke lebih dari satu kategori genre (multi genre) menunjukkan distribusi skor popularitas yang lebih tinggi dibandingkan lagu Single-Genre, mengindikasikan bahwa daya tarik crossover antar playlist berkorelasi positif dengan eksposur pendengar di Spotify.
+
+## Deliverables & Publication Links
