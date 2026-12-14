@@ -121,6 +121,7 @@ Seluruh alur *data wrangling*, validasi otomatis, dan analisis eksploratif (EDA)
 ## Deliverables & Publication Links
 Github Repository: https://github.com/NafisAchsanul/FINAL-PROJECT-TEKNIK-SAMPLING-DAN-DATA-WRANGLING
 Kaggle Notebook: https://www.kaggle.com/code/rayhannaafi/final-project-tsdw
+Video Presentasi: https://youtu.be/VQ1HnpyTGcw
 
 ## Penggunaan AI yang Bertanggung Jawab (Responsible Use of AI)
 Perangkat berbasis AI digunakan untuk membantu penyusunan draf kode (*code drafting*), penelusuran galat (*debugging*), penstrukturan modul, serta penyusunan dokumentasi laporan dan README. Seluruh anggota kelompok telah meninjau, menjalankan ulang, dan memverifikasi setiap baris kode maupun interpretasi analisis yang diserahkan. Seluruh keputusan terkait kualitas data dan temuan yang dilaporkan telah diperiksa kembali terhadap dataset sumber serta keluaran (*output*) yang dihasilkan oleh kedua anggota kelompok.
