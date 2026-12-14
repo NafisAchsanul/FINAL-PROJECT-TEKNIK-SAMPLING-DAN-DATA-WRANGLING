@@ -21,9 +21,6 @@ Source: Spotify Genre dataset provided through the official course repository:
 https://github.com/neni1705/FinalProject_DataWrangling-DS-ITS
 
 ### Analytical Question
-
-<img width="1584" height="1084" alt="image" src="https://github.com/user-attachments/assets/8e38738f-b4c8-4207-9f72-cd36e47ff533" />
-
 1. Bagaimana `energy`, `danceability`, `valence`, `acousticness`, `speechiness` berbeda antar `playlist_genre`?
 Genre Pop menempati rata-rata popularitas tertinggi sekaligus memiliki danceability dan valence yang tinggi, sedangkan EDM mendominasi pada aspek energy dan loudness namun memiliki median popularitas yang lebih rendah akibat banyaknya trek instrumental/klub niche. Sebaliknya, Rap menonjol dengan nilai speechiness tertinggi jauh melampaui lima genre lainnya.
 
@@ -32,6 +29,8 @@ Terlihat bukti kuat, fenomena yang terjadi pada industri musik modern, di mana r
 
 3. Bagaimana `energy` berubah menurut dekade rilis pada tiap genre?
 Lagu-lagu yang masuk ke lebih dari satu kategori genre (multi genre) menunjukkan distribusi skor popularitas yang lebih tinggi dibandingkan lagu Single-Genre, mengindikasikan bahwa daya tarik crossover antar playlist berkorelasi positif dengan eksposur pendengar di Spotify.
+
+<img width="1584" height="1084" alt="image" src="https://github.com/user-attachments/assets/8e38738f-b4c8-4207-9f72-cd36e47ff533" />
 
 ## Repository Structure
 ```
