@@ -66,7 +66,7 @@ FINAL-PROJECT-TEKNIK-SAMPLING-DAN-DATA-WRANGLING/
 └── .gitignore
 ```
 
-## Anggota Kelompok
+## Member Contribution
 
 | Nama | NRP | Kontribusi |
 | :--- | :---: | :--- |
