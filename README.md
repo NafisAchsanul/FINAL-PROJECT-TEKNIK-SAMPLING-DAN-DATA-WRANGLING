@@ -65,5 +65,13 @@ FINAL-PROJECT-TEKNIK-SAMPLING-DAN-DATA-WRANGLING/
 ├── README.md
 └── .gitignore
 ```
+
+## Anggota Kelompok
+
+| Nama | NRP | Kontribusi |
+| :--- | :---: | :--- |
+| Rayhan Naafi' Firdausa Muhammad | 5052251039 | Task A, Task C (quality assessment, issue log, indikator kualitas), Task D, Task E (EDA dan interpretasi), Task F, GitHub repository dan Kaggle Notebook |
+| Nafis Achsanul Wafi | 5052251045 | Task A, Task B, Presentation slides, Repository file upload |
+
 ## Deliverables & Publication Links
 Kaggle Notebook: https://www.kaggle.com/code/rayhannaafi/final-project-tsdw
