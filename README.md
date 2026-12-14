@@ -34,6 +34,36 @@ Terlihat bukti kuat, fenomena yang terjadi pada industri musik modern, di mana r
 Lagu-lagu yang masuk ke lebih dari satu kategori genre (multi genre) menunjukkan distribusi skor popularitas yang lebih tinggi dibandingkan lagu Single-Genre, mengindikasikan bahwa daya tarik crossover antar playlist berkorelasi positif dengan eksposur pendengar di Spotify.
 
 ## Repository Structure
+FINAL-PROJECT-TEKNIK-SAMPLING-DAN-DATA-WRANGLING/
+├── data/
+│   ├── raw/
+│   │   └── spotify_songs.csv
+│   ├── interim/
+│   │   └── spotify_songs_clean.csv
+│   └── processed/
+│       ├── spotify_songs_final.csv
+│       └── spotify_songs_integrated.csv
+├── notebooks/
+│   ├── 01_data_understanding.ipynb
+│   ├── 02_quality_assessment.ipynb
+│   ├── 03_cleaning_transformation.ipynb
+│   ├── 04_validation_eda.ipynb
+│   └── 05_kaggle_publication.ipynb
+├── src/
+│   ├── __init__.py
+│   ├── cleaning.py
+│   ├── transformation.py
+│   └── validation.py
+├── reports/
+│   ├── data_dictionary.csv
+│   ├── quality_issue_log.csv
+│   ├── quality_comparison.csv
+│   ├── validation_result.csv
+│   └── final_report.md
+├── figures/
+├── requirements.txt
+├── README.md
+└── .gitignore
 
 ## Deliverables & Publication Links
 Kaggle Notebook: https://www.kaggle.com/code/rayhannaafi/final-project-tsdw
