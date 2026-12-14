@@ -1,0 +1,8 @@
+Check,Status,Evidence
+1. Required Columns Exist,PASS,12 kolom wajib terverifikasi
+2. Zero Missing Values in Core Columns,PASS,Missing cells: 0
+3. Unique Primary Identifier (track_id),PASS,Unique: 28351 / 28351
+"4. Audio Probabilities in [0, 1]",PASS,Semua 7 fitur probabilistik valid
+"5. Domain Constraints (tempo > 0 & pop in [0,100])",PASS,Min tempo: 35.48 BPM
+6. Derived Consistency (duration_min),PASS,Konsisten dengan (duration_ms / 60000).round(2)
+7. Integration Integrity (No Row Multiplication),PASS,Row count tetap 28351
