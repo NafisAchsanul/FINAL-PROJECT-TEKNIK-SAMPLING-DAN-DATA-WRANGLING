@@ -36,3 +36,4 @@ Lagu-lagu yang masuk ke lebih dari satu kategori genre (multi genre) menunjukkan
 ## Repository Structure
 
 ## Deliverables & Publication Links
+Kaggle Notebook: https://www.kaggle.com/code/rayhannaafi/final-project-tsdw
