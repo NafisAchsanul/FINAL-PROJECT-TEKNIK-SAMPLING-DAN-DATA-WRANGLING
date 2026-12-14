@@ -123,6 +123,8 @@ Github Repository: https://github.com/NafisAchsanul/FINAL-PROJECT-TEKNIK-SAMPLIN
 
 Kaggle Notebook: https://www.kaggle.com/code/rayhannaafi/final-project-tsdw
 
+Presentation Slides: https://www.canva.com/design/DAHcWvq2F_g/db0Epl2XvEhzXiIfkfwY4w/edit
+
 Video Presentasi: https://youtu.be/VQ1HnpyTGcw
 
 ## Penggunaan AI yang Bertanggung Jawab (Responsible Use of AI)
